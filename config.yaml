@@ -19,10 +19,10 @@ models:
   - deepseek-r1:14b:
 #      system_prompt: Respond naturally and professionally
       judge: true
-  - gemma3:12b:
+  - gemma3:4b:
 #      system_prompt: Respond naturally and professionally
       judge: true
-  - SpeakLeash/bielik-11b-v2.3-instruct:Q8_0:
+  - SpeakLeash/bielik-11b-v2.3-instruct:Q4_K_M:
 #      system_prompt: Respond naturally and professionally
       judge: true
   - qwen3:14b:
