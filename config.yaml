@@ -58,7 +58,7 @@ models:
 
 ollama_url: http://localhost:11434
 log_level: INFO
-http_timeout: 60.0
+http_timeout: 300.0
 
 commands:
   - help:
